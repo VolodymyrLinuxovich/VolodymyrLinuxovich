@@ -12,7 +12,7 @@
 - 🎯 Focus: AI agents and evaluation, data pipelines, GPU computing, geospatial and climate data.
 - 🛰 Working with Sentinel-2 and ERA5 data, downscaled climate projections and geospatial pipelines.
 - 🇺🇦 From Ukraine; my projects span heat risk, wildfire exposure and UAV coordination.
-- 📈 Kaggle: [rank 10 of 600](https://www.kaggle.com/competitions/store-sales-time-series-forecasting/leaderboard) in Store Sales forecasting, top 1% in Housing Prices, 100+ [public notebooks](https://www.kaggle.com/volodymyrborysenko/code).
+- 📈 Kaggle: peaked at [rank 7 of 566](https://www.kaggle.com/competitions/store-sales-time-series-forecasting/leaderboard) in Store Sales forecasting and top 1% in Housing Prices, 300+ [public notebooks](https://www.kaggle.com/volodymyrborysenko/code).
 
 ---
 
@@ -28,17 +28,17 @@
 
 ### 🌐 Open source
 
-177 merged pull requests across 15 established open source projects. Top 5:
+328 merged pull requests across 20 established open source projects. Highlights:
 
 | Project | Merged | Highlights |
 |---|:---:|---|
-| **[All the Places](https://github.com/alltheplaces/alltheplaces)** | 156 | Added 108 spiders covering 2.8 million+ locations, including city tree registers for [Berlin](https://github.com/alltheplaces/alltheplaces/pull/20629), [Toronto](https://github.com/alltheplaces/alltheplaces/pull/20633) and [Amsterdam](https://github.com/alltheplaces/alltheplaces/pull/20690), [Royal Mail](https://github.com/alltheplaces/alltheplaces/pull/19405) and [NTT public telephones](https://github.com/alltheplaces/alltheplaces/pull/19475), and fixed existing spiders such as [Coles](https://github.com/alltheplaces/alltheplaces/pull/19272) |
+| **[All the Places](https://github.com/alltheplaces/alltheplaces)** | 292 | Added 160 spiders covering 5 million+ locations, including city tree registers for [Berlin](https://github.com/alltheplaces/alltheplaces/pull/20629), [Toronto](https://github.com/alltheplaces/alltheplaces/pull/20633) and [Amsterdam](https://github.com/alltheplaces/alltheplaces/pull/20690), [Royal Mail](https://github.com/alltheplaces/alltheplaces/pull/19405) and [NTT public telephones](https://github.com/alltheplaces/alltheplaces/pull/19475), and fixed existing spiders such as [Coles](https://github.com/alltheplaces/alltheplaces/pull/19272) |
 | **[OWASP Java Encoder](https://github.com/OWASP/owasp-java-encoder)** | 5 | Added the new [`Encode.forJson`](https://github.com/OWASP/owasp-java-encoder/pull/151) API, [escaped DEL and C1 controls](https://github.com/OWASP/owasp-java-encoder/pull/166) in the JavaScript encoders, [added XML 1.1 tags and EL functions](https://github.com/OWASP/owasp-java-encoder/pull/168), [propagated the forUri deprecation](https://github.com/OWASP/owasp-java-encoder/pull/170) and [fixed OSGi import ranges](https://github.com/OWASP/owasp-java-encoder/pull/174) |
-| **[PySAL](https://github.com/pysal)** | 3 | [Accepted libpysal `Graph` in `Gini_Spatial`](https://github.com/pysal/inequality/pull/125) with about 60x faster pair counting, plus fixes in [mgwr](https://github.com/pysal/mgwr/pull/173) and [segregation](https://github.com/pysal/segregation/pull/301) |
+| **[PySAL](https://github.com/pysal)** | 4 | [Accepted libpysal `Graph` in `Gini_Spatial`](https://github.com/pysal/inequality/pull/125) with about 60x faster pair counting, plus fixes in [mgwr](https://github.com/pysal/mgwr/pull/173), [segregation](https://github.com/pysal/segregation/pull/301) and [spint](https://github.com/pysal/spint/pull/59) |
 | **[Apify Crawlee](https://github.com/apify/crawlee)** | 2 | [Restored request queue counts after a restart](https://github.com/apify/crawlee/pull/4303) and [emptied an unopened inner queue on purge](https://github.com/apify/crawlee/pull/4394) |
 | **[GeoPandas](https://github.com/geopandas/geopandas)** | 2 | [Made the explode index dtype consistent](https://github.com/geopandas/geopandas/pull/3871) across platforms and [removed a dead testing helper](https://github.com/geopandas/geopandas/pull/3869) |
 
-Also merged in NVIDIA NeMo Curator, OWASP Dependency-Check, Kigali Sim, rioxarray, Dependency-Track and others. In review at [Apify SDK](https://github.com/apify/apify-sdk-js/pull/894), [OWASP ESAPI](https://github.com/ESAPI/esapi-java-legacy/pulls?q=is%3Apr+author%3AVolodymyrLinuxovich), [GeoPandas](https://github.com/geopandas/geopandas/pull/3879) and [Newton](https://github.com/newton-physics/newton/pull/4600).
+Also merged in Folium (5), Stingray (3), PyTables (2), NVIDIA NeMo Curator, OWASP Dependency-Check, Kigali Sim, rioxarray, Dependency-Track and others. In review at [Apify SDK](https://github.com/apify/apify-sdk-js/pull/894), [OWASP ESAPI](https://github.com/ESAPI/esapi-java-legacy/pulls?q=is%3Apr+author%3AVolodymyrLinuxovich) and [GeoPandas](https://github.com/geopandas/geopandas/pull/3879).
 
 ---
 
