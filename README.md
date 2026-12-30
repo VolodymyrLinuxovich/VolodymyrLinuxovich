@@ -47,6 +47,8 @@ Also merged in Folium (5), Stingray (3), PyTables (2), NVIDIA NeMo Curator, OWAS
 - **[Berkeley SkyDeck](https://skydeck.berkeley.edu/), 2026**  
   Founding engineer at Stoa, a startup in UC Berkeley's SkyDeck accelerator.
 
+- **All-Ukrainian Programming Cup, 3rd place and Jane Street Award, 2025**
+
 - **[RISE Global Winner](https://www.risefortheworld.org/global-winners/) (Schmidt Futures & Rhodes Trust), 2024**  
   Top 100 of 50,000+ from 170+ countries with scholarship and project funding.
 
@@ -58,8 +60,6 @@ Also merged in Folium (5), Stingray (3), PyTables (2), NVIDIA NeMo Curator, OWAS
 
 - **[INFOMATRIX International Platinum Medal](https://kman.kyiv.ua/ua/Final-Mizhnarodnoho-konkursu-INFOMATRIX-2024), 2024**  
   1st place among 300 participants for advanced combat simulation with stochastic Lanchester models and RL-aided route planning.
-
-- **All-Ukrainian Programming Cup, 3rd place and Jane Street Award, 2025**
 
 - **[NASA Space Apps Challenge](https://www.spaceappschallenge.org/2023/find-a-team/fire-impactology/?tab=project), 2nd place in Ukraine, 2023**  
   FireImpactology wildfire and air quality pipeline.
